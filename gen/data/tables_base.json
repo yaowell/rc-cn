@@ -1,0 +1,1660 @@
+{
+ "exact": {
+  "ACTION SEQUENCE": "动作序列",
+  "Access Token": "访问令牌",
+  "Action Options": "动作选项",
+  "Actions": "动作",
+  "Add Delay": "添加延迟",
+  "Add Else If": "添加否则如果",
+  "Add Else": "添加否则",
+  "Add Nested If": "添加嵌套如果",
+  "Add": "添加",
+  "App Launch": "应用启动",
+  "App": "应用",
+  "Are you sure you want to clear all actions from this trigger?": "确定要清除此触发器的全部动作吗？",
+  "Bluetooth Device": "蓝牙设备",
+  "Broker Host": "服务器主机",
+  "Cancel": "取消",
+  "Change Macro…": "更改宏…",
+  "Choose a status to evaluate": "选择要判断的状态",
+  "Clear All Actions": "清除全部动作",
+  "Clear": "清除",
+  "Client ID": "客户端 ID",
+  "Configuration file has been saved.": "配置文件已保存。",
+  "Configuration restored. Return to Triggers to see changes.": "配置已恢复。返回触发器页查看更改。",
+  "Connected to Device": "已连接设备",
+  "Connected to Home Assistant successfully!": "已成功连接 Home Assistant！",
+  "Connected to Keyboard Maestro Web Server successfully!": "已成功连接 Keyboard Maestro Web 服务器！",
+  "Connected to Network": "已连接网络",
+  "Connecting to Home Assistant...": "正在连接 Home Assistant…",
+  "Connecting to Keyboard Maestro Web Server...": "正在连接 Keyboard Maestro Web 服务器…",
+  "Connecting to MQTT Broker...": "正在连接 MQTT 服务器…",
+  "Connection Failed": "连接失败",
+  "Connection Successful": "连接成功",
+  "Copied to Clipboard": "已复制到剪贴板",
+  "Copied!": "已复制！",
+  "Copy Path": "复制路径",
+  "Copy Settings": "复制设置",
+  "Copy": "复制",
+  "Could not connect to MQTT broker": "无法连接 MQTT 服务器",
+  "Could not export configuration": "无法导出配置",
+  "Custom Swipe": "自定义滑动",
+  "Day Required": "必须选择日期",
+  "Debug Log": "调试日志",
+  "Default Topic Prefix": "默认主题前缀",
+  "Delete Block": "删除代码块",
+  "Delete Else If": "删除否则如果",
+  "Delete": "删除",
+  "Device Locked": "设备已锁定",
+  "Device Unlocked": "设备已解锁",
+  "Disabled": "已停用",
+  "Disconnected from Device": "已断开设备",
+  "Disconnected from Network": "已断开网络",
+  "Edit Action": "编辑动作",
+  "Edit Condition": "编辑条件",
+  "Edit Delay": "编辑延迟",
+  "Edit Parameter / Value…": "编辑参数/值…",
+  "Enable All Triggers": "启用全部触发器",
+  "Enable Home Assistant": "启用 Home Assistant",
+  "Enable Keyboard Maestro": "启用 Keyboard Maestro",
+  "Enable MQTT": "启用 MQTT",
+  "Enabled (Default URL)": "已启用（默认 URL）",
+  "Enabled (URL not configured)": "已启用（URL 未配置）",
+  "End Time (e.g. 17:00)": "结束时间（如 17:00）",
+  "Ensure AirPlay devices are reachable.": "请确保 AirPlay 设备可达。",
+  "Ensure Bluetooth devices are paired.": "请确保蓝牙设备已配对。",
+  "Enter Home Assistant command or entity ID (e.g. toggle light.bedroom or call light.turn_on light.bedroom):": "输入 Home Assistant 命令或实体 ID（如 toggle light.bedroom 或 call light.turn_on light.bedroom）：",
+  "Enter IP address or hostname of your MQTT broker:": "输入 MQTT 服务器 IP 或主机名：",
+  "Enter Macro Name or UUID (and optional trigger value):": "输入宏名称或 UUID（可附带触发值）：",
+  "Enter SSID": "输入 SSID",
+  "Enter a new name for this NFC tag:": "输入此 NFC 标签的新名称：",
+  "Enter a value (0-100)": "输入数值（0-100）",
+  "Enter default topic prefix for published events:": "输入事件发布的默认主题前缀：",
+  "Enter delay in seconds": "输入延迟秒数",
+  "Enter exact device name": "输入确切设备名",
+  "Enter optional broker password:": "输入服务器密码（可选）：",
+  "Enter optional broker username:": "输入服务器用户名（可选）：",
+  "Enter optional trigger parameter/value passed to KM %TriggerValue%:": "输入传给 KM %TriggerValue% 的触发参数/值（可选）：",
+  "Enter start and end time (e.g. 09:00 - 17:00 or 9:00 AM - 5:00 PM):": "输入开始与结束时间（如 09:00 - 17:00）：",
+  "Enter terminal command (runs as root)": "输入终端命令（以 root 运行）",
+  "Enter the MQTT topic and payload to publish:": "输入要发布的 MQTT 主题与内容：",
+  "Enter the Web Server URL from Keyboard Maestro Preferences (e.g. http://192.168.1.50:4490 or https://192.168.1.30:4491):": "输入 Keyboard Maestro 偏好设置中的 Web 服务器 URL（如 http://192.168.1.50:4490）：",
+  "Enter the full base URL of your Home Assistant instance:": "输入 Home Assistant 的完整基础 URL：",
+  "Enter the optional password configured in Keyboard Maestro Web Server preferences:": "输入 Keyboard Maestro Web 服务器偏好中设置的密码（可选）：",
+  "Enter the optional username configured in Keyboard Maestro Web Server preferences:": "输入 Keyboard Maestro Web 服务器偏好中设置的用户名（可选）：",
+  "Enter the port number of your MQTT broker (default: 1883):": "输入 MQTT 服务器端口（默认 1883）：",
+  "Enter toast title, subtitle and SFSymbol name": "输入弹窗标题、副标题和 SFSymbol 名称",
+  "Enter unique client identifier for this device:": "输入本设备唯一的客户端标识：",
+  "Enter value passed to KM %TriggerValue% (leave empty for none):": "输入传给 KM %TriggerValue% 的值（留空为无）：",
+  "Error": "错误",
+  "Execute as Root": "以 Root 执行",
+  "Export Configuration": "导出配置",
+  "Export Error": "导出错误",
+  "Export Failed": "导出失败",
+  "Export Successful": "导出成功",
+  "Failed to Load Entities": "加载实体失败",
+  "Failed to Load Macros": "加载宏失败",
+  "Failed to fetch devices": "获取设备失败",
+  "Favorite": "收藏",
+  "Fetching paired devices...": "正在获取已配对设备…",
+  "HTTP 401: Unauthorized (Check Username / Password)": "HTTP 401：未授权（检查用户名/密码）",
+  "Home Assistant Command": "Home Assistant 命令",
+  "Home Assistant Not Configured": "Home Assistant 未配置",
+  "Home Assistant URL": "Home Assistant URL",
+  "Home Assistant": "Home Assistant",
+  "Import Configuration": "导入配置",
+  "Import Failed": "导入失败",
+  "Import Successful": "导入成功",
+  "Import": "导入",
+  "Integrations": "集成服务",
+  "Invalid configuration file": "配置文件无效",
+  "Keyboard Maestro Macro": "Keyboard Maestro 宏",
+  "Keyboard Maestro Not Configured": "Keyboard Maestro 未配置",
+  "Keyboard Maestro Password": "Keyboard Maestro 密码",
+  "Keyboard Maestro Server URL": "Keyboard Maestro 服务器 URL",
+  "Keyboard Maestro Username": "Keyboard Maestro 用户名",
+  "Keyboard Maestro": "Keyboard Maestro",
+  "Keyword to match": "要匹配的关键词",
+  "Leave empty for any payload, or e.g. ON": "留空匹配任意内容，或如 ON",
+  "Loading...": "加载中…",
+  "Long-Lived Access Token": "长期访问令牌",
+  "MQTT Broker Host": "MQTT 服务器主机",
+  "MQTT Client ID": "MQTT 客户端 ID",
+  "MQTT Password": "MQTT 密码",
+  "MQTT Port": "MQTT 端口",
+  "MQTT Topic": "MQTT 主题",
+  "MQTT Username": "MQTT 用户名",
+  "MQTT": "MQTT",
+  "MQTT: Publish Topic": "MQTT：发布主题",
+  "Macro Name or UUID (e.g. Sleep Display)": "宏名称或 UUID（如 Sleep Display）",
+  "Macro": "宏",
+  "Manual Entry": "手动输入",
+  "Media Paused": "媒体已暂停",
+  "Media Playing": "媒体播放中",
+  "Media Track Changed": "媒体曲目切换",
+  "Missing Configuration": "缺少配置",
+  "Missing Topic": "缺少主题",
+  "Modify the command": "修改命令",
+  "My Device": "我的设备",
+  "My Tag": "我的标签",
+  "NFC Error": "NFC 错误",
+  "NFC Not Supported": "不支持 NFC",
+  "NFC Scanning": "NFC 扫描中",
+  "NFC Tag": "NFC 标签",
+  "Name Required": "必须填写名称",
+  "New Trigger": "新建触发器",
+  "No Actions": "无动作",
+  "No Devices Found": "未找到设备",
+  "No Paired Devices Found": "未找到已配对设备",
+  "No actions configured for this trigger. Tap to add actions first.": "此触发器尚未配置动作，请先点按添加动作。",
+  "No parameter configured": "未配置参数",
+  "No valid actions found.": "未找到有效动作。",
+  "Not Configured": "未配置",
+  "Not configured": "未配置",
+  "Notification": "通知",
+  "OK": "好",
+  "Optional": "可选",
+  "Parameter / Value (optional)": "参数/值（可选）",
+  "Password": "密码",
+  "Paste Above": "粘贴到上方",
+  "Paste Below": "粘贴到下方",
+  "Paste the access token generated from your Home Assistant profile:": "粘贴 Home Assistant 个人资料页生成的访问令牌：",
+  "Paste": "粘贴",
+  "Payload (e.g. ON, TOGGLE, 1, or JSON)": "内容（如 ON、TOGGLE、1 或 JSON）",
+  "Please configure Broker Host first.": "请先配置服务器主机。",
+  "Please configure Keyboard Maestro Web Server URL first.": "请先配置 Keyboard Maestro Web 服务器 URL。",
+  "Please configure Server URL and Access Token first.": "请先配置服务器 URL 和访问令牌。",
+  "Please configure your Home Assistant Server URL and Access Token in Settings.": "请在设置中配置 Home Assistant 服务器 URL 和访问令牌。",
+  "Please configure your Keyboard Maestro Web Server URL in Settings.": "请在设置中配置 Keyboard Maestro Web 服务器 URL。",
+  "Please enter a WiFi network name.": "请输入 WiFi 网络名称。",
+  "Please enter an MQTT topic to subscribe to.": "请输入要订阅的 MQTT 主题。",
+  "Please install SpringCuts from Havoc to enable shortcuts support.": "请从 Havoc 源安装 SpringCuts 以启用快捷指令支持。",
+  "Please select at least one day.": "请至少选择一天。",
+  "Please wait": "请稍候",
+  "Port": "端口",
+  "Power Connected": "已接通电源",
+  "Power Disconnected": "电源已断开",
+  "Ready to Scan (NDEF Mode)...": "准备扫描（NDEF 模式）…",
+  "Ready to Scan (Tag Mode)...": "准备扫描（标签模式）…",
+  "Ready to Scan": "准备扫描",
+  "Record Tap": "录制点击",
+  "Remove Else": "移除否则",
+  "Remove Parameter": "移除参数",
+  "Rename Tag": "重命名标签",
+  "Retry": "重试",
+  "Root Command": "Root 命令",
+  "SFSymbol name (optional, e.g. info.circle)": "SFSymbol 名称（可选，如 info.circle）",
+  "Save": "保存",
+  "Scan Cancelled": "扫描已取消",
+  "Scan NFC Tag": "扫描 NFC 标签",
+  "Scanning for devices...": "正在扫描设备…",
+  "Scheduled Trigger": "定时触发器",
+  "Search Actions": "搜索动作",
+  "Search Apps": "搜索应用",
+  "Search Entities": "搜索实体",
+  "Search Macros & Groups": "搜索宏与分组",
+  "Search Shortcuts": "搜索快捷指令",
+  "Select Action": "选择动作",
+  "Select AirPlay Device": "选择 AirPlay 设备",
+  "Select App": "选择应用",
+  "Select Bluetooth Device": "选择蓝牙设备",
+  "Select Shortcut": "选择快捷指令",
+  "Select a system event to trigger actions.": "选择一个用于触发动作的系统事件。",
+  "Select a trigger type to expand your RemoteCompanion setup.": "选择触发器类型以扩展你的 RemoteCompanion 设置。",
+  "Select desired mode/lens": "选择所需模式/镜头",
+  "Select desired state": "选择所需状态",
+  "Server URL": "服务器 URL",
+  "Set": "设定",
+  "Settings": "设置",
+  "SpringCuts Missing": "缺少 SpringCuts",
+  "Start Time (e.g. 09:00)": "开始时间（如 09:00）",
+  "Subtitle (optional)": "副标题（可选）",
+  "System Event": "系统事件",
+  "Test Connection": "测试连接",
+  "Test Macro": "测试宏",
+  "Testing Connection...": "正在测试连接…",
+  "There are no actions in this sequence to export.": "此序列没有可导出的动作。",
+  "This device does not support NFC reading.": "此设备不支持 NFC 读取。",
+  "Time of Day Condition": "时段条件",
+  "Title (required)": "标题（必填）",
+  "Toast": "弹窗",
+  "Topic (e.g. home/livingroom/light/set)": "主题（如 home/livingroom/light/set）",
+  "Topic Prefix": "主题前缀",
+  "Trigger (No Parameter)": "触发（无参数）",
+  "Trigger Value / Parameter (optional)": "触发值/参数（可选）",
+  "Trigger with Parameter…": "带参数触发…",
+  "UI Tweaker": "界面调整器",
+  "Unfavorite": "取消收藏",
+  "Update AirPlay Device": "更新 AirPlay 设备",
+  "Update delay in seconds": "更新延迟秒数",
+  "Update": "更新",
+  "Username": "用户名",
+  "Web Server URL": "Web 服务器 URL",
+  "Web UI": "网页控制台",
+  "WiFi Network": "WiFi 网络",
+  "e.g. Inbound Alert": "如 Inbound Alert",
+  "e.g. com.apple.ShazamNotifications": "如 com.apple.ShazamNotifications",
+  "e.g. remotecompanion/cmd/ring": "如 remotecompanion/cmd/ring",
+  "x y  (e.g. 195 422)": "x y（如 195 422）",
+  "x y ms  (e.g. 195 422 800)": "x y 毫秒（如 195 422 800）",
+  "x1 y1 x2 y2  (e.g. 195 700 195 200)": "x1 y1 x2 y2（如 195 700 195 200）",
+  "192.168.1.50 or broker.local": "如 192.168.1.50 或 broker.local",
+  "TAP SCREEN NOW\nto record coordinates": "现在点击屏幕\n以录制坐标",
+  "Recording tap in 1...": "1 秒后录制点击…",
+  "Recording tap in 2...": "2 秒后录制点击…",
+  "Recording tap in 3...": "3 秒后录制点击…",
+  "last none": "无上次记录",
+  "Saved (leave blank to keep)": "已保存（留空保持不变）",
+  "Passcode": "密码",
+  "Passcode Not Changed": "密码未更改",
+  "Use Saved Passcode": "使用已保存的密码",
+  "Forget Saved Passcode": "清除已保存的密码",
+  "Set Focus": "设定专注模式",
+  "No SSH Hosts Configured": "未配置 SSH 主机",
+  "Select SSH Host": "选择 SSH 主机",
+  "Select Actions": "选择动作",
+  "Select All": "全选",
+  "Required": "必填",
+  "Icon": "图标",
+  "None": "无",
+  "When Triggered Again": "再次触发时",
+  "Keep Default Action": "保持默认行为",
+  "Haptic Feedback": "触感反馈",
+  "Toast Notifications": "弹出提示",
+  "Run History": "运行历史",
+  "Rename": "重命名",
+  "Stop Trigger": "停止触发器",
+  "Rename Trigger": "重命名触发器",
+  "Network name": "网络名称",
+  "Device name": "设备名称",
+  "Percent": "百分比",
+  "Time Limit": "时间上限",
+  "Seconds": "秒",
+  "Delay": "延迟",
+  "Repeat": "重复",
+  "Times": "次",
+  "Run Action": "运行动作",
+  "Edit Time Limit": "编辑时间上限",
+  "Edit Count": "编辑次数",
+  "Change Shortcut": "更换快捷指令",
+  "Run Silently": "静默运行",
+  "No SSH Hosts": "无 SSH 主机",
+  "Lua": "Lua",
+  "Keep Actions": "保留动作",
+  "Delete All": "全部删除",
+  "Wake Screen": "点亮屏幕",
+  "Banners": "横幅通知",
+  "Experimental NFC": "实验性 NFC",
+  "NFC With Screen Off": "息屏 NFC",
+  "Excluded Apps": "排除的应用",
+  "Wrap Long Names": "长名称换行",
+  "Logging": "日志",
+  "Lock Scrolling During Gestures": "手势播放期间锁定滚动",
+  "Only Unlock Out of Pocket": "仅离开口袋时解锁",
+  "Allow Direct Root Helper Calls": "允许直接调用 Root 助手",
+  "Longer Scan Window": "延长扫描窗口",
+  "Done": "完成",
+  "Set as Output": "设为输出",
+  "Unset as Output": "取消输出",
+  "Rises To": "升到",
+  "Drops To": "降到",
+  "Trigger Exists": "触发器已存在",
+  "Search Conditions": "搜索条件",
+  "Tick at least one day": "至少勾选一天",
+  "Search Devices": "搜索设备",
+  "Scanning for devices…": "正在扫描设备…",
+  "Loading paired devices…": "正在加载已配对设备…",
+  "No matching devices": "没有匹配的设备",
+  "No AirPlay devices found": "未找到 AirPlay 设备",
+  "No paired devices found": "未找到已配对设备",
+  "Not Found": "未找到",
+  "Current Output": "当前输出",
+  "Device Name": "设备名称",
+  "Use": "使用",
+  "Search Triggers": "搜索触发器",
+  "Try Again": "重试",
+  "Loading Focus modes…": "正在加载专注模式…",
+  "No Focus modes found": "未找到专注模式",
+  "Turns Off": "关闭",
+  "Turns On": "开启",
+  "Focus": "专注模式",
+  "Any": "任意",
+  "Loading…": "加载中…",
+  "Replay": "回放",
+  "Couldn't load the gesture": "无法加载手势",
+  "Couldn't Trim": "无法裁剪",
+  "Length": "时长",
+  "Touches": "触摸",
+  "Recorded": "已录制",
+  "Replace Recording": "替换录制",
+  "Delete Gesture": "删除手势",
+  "Stop on Touch": "触摸即停",
+  "Show Touches": "显示触摸点",
+  "Tab Size": "标签尺寸",
+  "Show Stop After": "自动弹出停止按钮",
+  "Record New Gesture": "录制新手势",
+  "Loading Gestures…": "正在加载手势…",
+  "No Gestures": "暂无手势",
+  "Touch": "点击",
+  "Select": "选择",
+  "Export All": "导出全部",
+  "Export": "导出",
+  "Time without a touch before the Stop button comes out by itself.": "多少秒无触摸后，停止按钮自动弹出。",
+  "Size of the red tab shown while recording.": "录制时显示的红色标签的大小。",
+  "Play": "播放",
+  "Record": "录制",
+  "New Gesture": "新手势",
+  "Replace Gesture?": "替换手势？",
+  "Replace": "替换",
+  "Rename Gesture": "重命名手势",
+  "Replace Recording?": "替换录制？",
+  "Delete Gesture?": "删除手势？",
+  "Manual": "手动",
+  "SSH Hosts": "SSH 主机",
+  "None Configured": "未配置",
+  "Start Scan": "开始扫描",
+  "No Triggers Found": "未找到触发器",
+  "Latest Recording": "最近一次录制",
+  "Whichever gesture was recorded last": "最后录制的那个手势",
+  "No actions recorded": "未录制任何动作",
+  "Keep": "保留",
+  "Clear History": "清除历史",
+  "No runs yet": "还没有运行记录",
+  "Stop All": "全部停止",
+  "Not running": "未在运行",
+  "No triggers are running": "没有正在运行的触发器",
+  "Test ·": "测试 ·",
+  "Choose a Host": "选择主机",
+  "e.g. uptime": "例如 uptime",
+  "SSH Host": "SSH 主机",
+  "Tap + in the top right to add a host": "点右上角的 + 添加主机",
+  "This Run": "本次运行",
+  "Saved": "已保存",
+  "Repeat Round": "重复轮次",
+  "No Variables Yet": "还没有变量",
+  "New Name": "新名称",
+  "Open Web UI": "打开 Web UI",
+  "Variables": "变量",
+  "Advanced Settings": "高级设置",
+  "Gestures": "手势",
+  "Running": "运行中",
+  "Test Kit": "测试套件",
+  "Search or Type a Symbol Name": "搜索或输入符号名称",
+  "Start": "开始",
+  "Couldn't Load Steps": "无法加载步骤",
+  "Automatic": "自动",
+  "Manual Steps": "手动步骤",
+  "Run": "运行",
+  "Run, Including Connections": "运行（含断连类开关）",
+  "Passcode for Tests": "测试用密码",
+  "Forget Now": "立即清除",
+  "Enter Again": "重新输入",
+  "Clear All": "全部清除",
+  "Delete All Reports?": "删除全部报告？",
+  "Stopping...": "正在停止…",
+  "Stop Test": "停止测试",
+  "Couldn't Load Report": "无法加载报告",
+  "Share Report": "分享报告",
+  "Share": "分享",
+  "Share With Personal Info": "分享（含个人信息）",
+  "End": "结束",
+  "Title": "标题",
+  "Search": "搜索",
+  "No matching triggers": "没有匹配的触发器",
+  "No other triggers have actions": "其他触发器没有动作",
+  "No actions": "无动作",
+  "Resume": "继续",
+  "Delete Trigger": "删除触发器",
+  "Other Name": "其他名称",
+  "Number or {variable}": "数字或 {variable}",
+  "Text, number or {variable}": "文本、数字或 {variable}",
+  "New Variable": "新建变量",
+  "Name": "名称",
+  "Value": "值",
+  "Name Not Allowed": "名称不允许",
+  "No Variables": "暂无变量",
+  "No value": "无值",
+  "Add Network": "添加网络",
+  "Enter the Wi-Fi network name exactly as it appears in Settings.": "输入与设置中显示完全一致的 Wi-Fi 网络名称。",
+  "Network Name": "网络名称",
+  "Copied": "已复制",
+  "API token copied to clipboard.": "API 令牌已复制到剪贴板。",
+  "Connected": "已连接",
+  "Add Network…": "添加网络…",
+  "API Token (optional)": "API 令牌（可选）",
+  "Generate New Token": "生成新令牌",
+  "Token Generated": "令牌已生成",
+  "A new API token has been generated and copied to your clipboard.": "新 API 令牌已生成并复制到剪贴板。",
+  "Device Controls": "设备控制",
+  "Next Track": "下一曲",
+  "Previous Track": "上一曲",
+  "Queue Current Album": "排队播放当前专辑",
+  "Queue Artist": "排队播放该歌手",
+  "Shuffle All Songs": "随机播放全部歌曲",
+  "Delete Currently Playing Song": "删除正在播放的歌曲",
+  "Volume Up": "音量加",
+  "Volume Down": "音量减",
+  "Set Volume...": "设置音量…",
+  "Set Ringer Volume...": "设置响铃音量…",
+  "Noise Control": "噪声控制",
+  "Silent Mode": "静音模式",
+  "Silent Vibration": "静音振动",
+  "Ring Vibration": "响铃振动",
+  "Screen Recording": "屏幕录制",
+  "Open Camera...": "打开相机…",
+  "Open Video Camera...": "打开视频相机…",
+  "Camera Shutter / Snap": "相机快门/抓拍",
+  "Camera Record Toggle": "相机录制开关",
+  "Open App...": "打开应用…",
+  "App Quick Action": "应用快捷操作",
+  "Kill App...": "杀掉应用…",
+  "Kill Current App": "杀掉当前应用",
+  "Home Button": "主屏幕按钮",
+  "App Switcher": "应用切换器",
+  "Previous App": "上一个应用",
+  "Control Center": "控制中心",
+  "Activate Siri": "唤起 Siri",
+  "Play Gesture...": "播放手势…",
+  "Record Gesture": "录制手势",
+  "Accessibility Shortcut": "辅助功能快捷键",
+  "Set Brightness...": "设置亮度…",
+  "Rotation Lock": "旋转锁",
+  "Lock Device": "锁定设备",
+  "Unlock Device...": "解锁设备…",
+  "Lock Toggle...": "锁定开关…",
+  "Do Not Disturb": "勿扰模式",
+  "Set Focus...": "设定专注模式…",
+  "Low Power Mode": "低电量模式",
+  "Auto-Lock (Display Sleep)": "自动锁定（息屏）",
+  "Button Triggers": "按键触发器",
+  "Cellular Data": "蜂窝数据",
+  "Location Services": "定位服务",
+  "Airplane Mode": "飞行模式",
+  "Connect Bluetooth...": "连接蓝牙…",
+  "Disconnect Bluetooth...": "断开蓝牙…",
+  "Connect AirPlay...": "连接 AirPlay…",
+  "Disconnect AirPlay": "断开 AirPlay",
+  "Respring Device": "注销设备",
+  "Safe Mode": "安全模式",
+  "Soft Reboot (ldrestart)": "软重启（ldrestart）",
+  "Userspace Reboot": "用户空间重启",
+  "Refresh Icon Cache (uicache)": "刷新图标缓存（uicache）",
+  "Home Assistant: Control Entity...": "Home Assistant：控制实体…",
+  "Keyboard Maestro: Trigger Macro...": "Keyboard Maestro：触发宏…",
+  "MQTT: Publish Topic...": "MQTT：发布主题…",
+  "SSH: Run Remote Command...": "SSH：运行远程命令…",
+  "Shortcuts: Run Shortcut...": "快捷指令：运行快捷指令…",
+  "SneakyCam: Take Photo": "SneakyCam：拍照",
+  "SneakyCam: Toggle Video": "SneakyCam：录像开关",
+  "Snapper: Open Area": "Snapper：框选区域",
+  "Snapper: Freeze Screen": "Snapper：冻结屏幕",
+  "Snapper: Instant Snap": "Snapper：立即截图",
+  "Snapper: Close All": "Snapper：全部关闭",
+  "AudioHandoff: Automatic Switching": "AudioHandoff：自动切换",
+  "Custom Lua Script": "自定义 Lua 脚本",
+  "If Condition...": "如果条件…",
+  "Repeat...": "重复…",
+  "Repeat While...": "当…重复…",
+  "Exit Repeat": "退出重复",
+  "Wait Until...": "等待直到…",
+  "Set Variable...": "设置变量…",
+  "Stop Trigger...": "停止触发器…",
+  "Terminal Command": "终端命令",
+  "Toast...": "弹出提示…",
+  "Search Results": "搜索结果",
+  "Set Volume": "设置音量",
+  "Set Ringer Volume": "设置响铃音量",
+  "Set Brightness": "设置亮度",
+  "Set Flashlight": "设置手电筒",
+  "Unlock Device": "解锁设备",
+  "Ask for Passcode": "询问密码",
+  "Lock Toggle": "锁定开关",
+  "Unlocks automatically with the device passcode, kept in the Keychain on this iPhone only.": "用设备密码自动解锁。密码只保存在本机的钥匙串中。",
+  "Enter the device passcode.": "输入设备密码。",
+  "Connect AirPlay": "连接 AirPlay",
+  "Connect Bluetooth": "连接蓝牙",
+  "Disconnect Bluetooth": "断开蓝牙",
+  "You must add at least one SSH host before creating an SSH action.\\nGo to Settings > Integrations > SSH Hosts.": "创建 SSH 动作前需先添加至少一台 SSH 主机。\\n前往 设置 > 集成 > SSH 主机。",
+  "Choose a target host for this remote command": "为这条远程命令选择目标主机",
+  "Asks for more": "继续询问",
+  "Triggers per Row": "每行触发器数",
+  "Compact Sections": "紧凑分区",
+  "Category Bar Lines": "分类栏行数",
+  "Deselect All": "取消全选",
+  "New Toast": "新建提示",
+  "Edit Toast": "编辑提示",
+  "Insert Variable": "插入变量",
+  "Shows as a popup on this device.": "在本机显示为弹窗。",
+  "Loading registered app shortcuts...": "正在加载已注册的应用快捷方式…",
+  "Unable to load native app shortcuts. Check the SpringBoard connection and retry.": "无法加载原生应用快捷方式。请检查 SpringBoard 连接后重试。",
+  "Native app shortcuts are unavailable on this device.": "本设备不支持原生应用快捷方式。",
+  "Choose a registered app shortcut. Its current native payload is resolved again when the action runs.": "选择一个已注册的应用快捷方式。运行时会重新解析其原生负载。",
+  "This app currently has no registered Quick Shortcuts. Apps may register dynamic shortcuts after being opened. Open the app, then refresh here.": "该应用目前没有注册的快捷方式。应用打开后可能会注册动态快捷方式，先打开应用再回来刷新。",
+  "AirPlay Connect": "AirPlay 连接",
+  "Turn On": "打开",
+  "(Saved Passcode)": "（已保存密码）",
+  "Choose what happens if this trigger fires while its actions are still running.": "选择触发器在动作仍在运行时再次触发时的处理方式。",
+  "Run Alongside": "并行运行",
+  "Stops that trigger's actions while they're still running, such as during a delay.": "停止该触发器仍在运行的动作（包括延迟等待中）。",
+  "No Name": "未命名",
+  "Enter terminal command": "输入终端命令",
+  "Connect to Bluetooth": "连接蓝牙",
+  "Lua Script": "Lua 脚本",
+  "Enter Lua code to execute": "输入要执行的 Lua 代码",
+  "Always Play": "始终播放",
+  "Play in Silent Mode": "静音模式下播放",
+  "Don't Play in Silent Mode": "静音模式下不播放",
+  "Never Play": "从不播放",
+  "Time of Day (Between)": "一天中的时段（介于）",
+  "Day of the Week": "星期几",
+  "Lock Status": "锁定状态",
+  "Player Status": "播放器状态",
+  "Wi-Fi Network": "Wi-Fi 网络",
+  "Bluetooth Device Connected": "蓝牙设备已连接",
+  "Not Connected": "未连接",
+  "Ringer Switch": "响铃开关",
+  "Not Recording": "未在录制",
+  "Not Charging": "未在充电",
+  "Battery Level": "电池电量",
+  "Volume Level": "音量大小",
+  "Front Application": "前台应用",
+  "Proximity Sensor": "距离传感器",
+  "Matches the exact name (case doesn't matter).": "名称需完全一致（不区分大小写）。",
+  "True when the level is above or below this percentage.": "电量高于或低于此百分比时成立。",
+  "Time of Day": "时段",
+  "Else If Condition": "否则如果条件",
+  "Repeat While": "当…重复",
+  "Wait Until": "等待直到",
+  "If Condition": "如果条件",
+  "The longest to wait, up to a day. Then the actions go on anyway.": "最长等待时间（至多一天）。超时后动作继续执行。",
+  "Ringer Volume": "响铃音量",
+  "The media volume to set, from 0 to 100.": "要设置的媒体音量，0 到 100。",
+  "The ringer and alerts volume to set, from 0 to 100.": "要设置的响铃与提醒音量，0 到 100。",
+  "The screen brightness to set, from 0 to 100.": "要设置的屏幕亮度，0 到 100。",
+  "How long to wait before the next action, up to a day.": "等待多久再执行下一个动作，至多一天。",
+  "Runs the actions inside this many times, up to 1,000. In their text, {round} becomes the current round.": "将内部动作重复执行指定次数（至多 1000 次）。动作文本中 {round} 会替换为当前轮次。",
+  "Enable Action": "启用动作",
+  "Disable Action": "停用动作",
+  "Edit Command": "编辑命令",
+  "Update your terminal command": "修改终端命令",
+  "Edit Lua Script": "编辑 Lua 脚本",
+  "Update your Lua code": "修改 Lua 代码",
+  "Add a server in Settings > Integrations > SSH Hosts first.": "请先在 设置 > 集成 > SSH 主机 中添加服务器。",
+  "Edit Unlock Action": "编辑解锁动作",
+  "Edit Lock Toggle Action": "编辑锁定开关动作",
+  "AirPlay Device": "AirPlay 设备",
+  "If triggered again while running, this sequence will start over.": "运行中再次触发时，从头重新开始执行。",
+  "If triggered again while running, the new trigger will be ignored.": "运行中再次触发时，忽略新的触发。",
+  "If triggered again while running, another run will start alongside.": "运行中再次触发时，另起一次并行运行。",
+  "Changes what happens when triggered again": "更改再次触发时的行为",
+  "Remote Host": "远程主机",
+  "Siri Shortcut": "Siri 快捷指令",
+  "Kill Application": "杀掉应用",
+  "This block contains 1 action.": "此代码块包含 1 个动作。",
+  "Actions that show a banner when a trigger runs them. A banner that comes while the screen is off waits until it turns on, unless Wake Screen is on.": "触发器运行这些动作时显示横幅。息屏时到来的横幅会等屏幕点亮后再显示，除非开启了点亮屏幕。",
+  "Experimental NFC requires iPhone XS or later.": "实验性 NFC 需要 iPhone XS 或更新机型。",
+  "Enabling Experimental NFC gives control of the NFC sensor back to iOS. This is so that express cards, tags, and passes still work as intended. iOS has an internal NFC cooldown of about 3 seconds. For cards and keys to work while the phone is locked, keep NFC With Screen Off set to Off.": "开启实验性 NFC 会将 NFC 传感器控制权交还 iOS，以确保交通卡、标签和门禁卡正常工作。iOS 内部有约 3 秒的 NFC 冷却时间。若要在锁屏时使用卡片和钥匙，请保持息屏 NFC 为关闭。",
+  "Compact shows a grid of tiles instead of a list. Triggers per Row applies to Triggers in Compact.": "紧凑模式以磁贴网格代替列表。每行触发器数在紧凑模式下作用于触发器页。",
+  "How long a press waits for the next one before it counts. A shorter time responds sooner and needs quicker presses.": "一次按压等待下一次按压的最长时间。时间越短响应越快，但需要更快连按。",
+  "Lets scripts, terminals and other tools call the root helper directly. Any app on this device can then get root, so leave it off unless you need it.": "允许脚本、终端等工具直接调用 Root 助手。此后本机任何应用都可获得 root 权限，除非确有需要否则请勿开启。",
+  "Volume Sequence": "音量序列",
+  "How soon after a volume press the other volume button completes an Up then Down or Down then Up sequence.": "按下一个音量键后，再按另一个键多少秒内算作「加后减」或「减后加」序列。",
+  "Power Clicks": "电源连按",
+  "How long a Power press waits for the next click before the clicks count as a double, triple or quadruple click.": "电源键连按的间隔上限，超过则不算双击/三击/四击。",
+  "Home Clicks": "主屏幕连按",
+  "How long a Home press waits for the next click before the clicks count as a double, triple or quadruple click.": "主屏幕键连按的间隔上限，超过则不算双击/三击/四击。",
+  "Volume Hold": "音量长按",
+  "How long a Volume Up or Down press is held before it counts as a hold rather than a tap. Taps wait this long when a hold trigger is set.": "音量键按住多久算长按而非点按。设置了长按触发器时，点按也需等待此时长。",
+  "Power Hold": "电源长按",
+  "How long a Power press is held before it counts as a long press.": "电源键按住多久算长按。",
+  "Minimal records triggers, their actions and conditions, and errors. Full records every step, for tracking down a problem.": "最小模式记录触发器、动作、条件与错误。完整模式记录每一步，用于排查问题。",
+  "How long a tag can still be tapped after the screen turns off. Off reads tags only while the screen is on.": "息屏后标签仍可刷取的时长。关闭则仅在亮屏时可读。",
+  "The NFC reader stays in use while the screen is off. That costs battery (about 3% an hour on an iPhone 8) and warms the phone, and the system may switch the reader off for a few minutes. A longer window only helps when tags are tapped long after the screen goes dark.": "息屏期间 NFC 读取器持续工作，会增加耗电（iPhone 8 约每小时 3%）并发热，系统也可能将其关闭数分钟。延长窗口只在息屏很久后才刷标签时有帮助。",
+  "App launched! starting didFinishLaunchingWithOptions": "应用已启动！进入 didFinishLaunchingWithOptions",
+  "Window created": "窗口已创建",
+  "Nav created": "导航已创建",
+  "Select Apps": "选择应用",
+  "Edit Audio Output": "编辑音频输出",
+  "New Audio Output": "新建音频输出",
+  "Trigger Event": "触发事件",
+  "Select Device": "选择设备",
+  "Output Unset:": "输出已取消：",
+  "Output Set:": "输出已设置：",
+  "Checked actions show a banner whenever a trigger runs them. Toggles show their new state; other actions show their name.": "勾选的动作在触发器运行时显示横幅。开关类显示切换后的状态；其他动作显示名称。",
+  "Runs once each time the battery charges to this level.": "每次充电到此电量时运行一次。",
+  "Runs once each time the battery drains to this level.": "每次掉电到此电量时运行一次。",
+  "Edit Bluetooth": "编辑蓝牙",
+  "New Bluetooth": "新建蓝牙",
+  "Disconnected from": "已断开",
+  "Connected to": "已连接",
+  "Silent Vibrate": "静音振动",
+  "Lock State": "锁定状态",
+  "Levels are stored as a number, such as 85.": "电量以数字保存，例如 85。",
+  "Each row shows the answer this phone gives now; the variable stores the answer at run time.": "每行显示本机当前的应答值；变量在运行时保存应答值。",
+  "Every Day": "每天",
+  "Loading devices…": "正在加载设备…",
+  "Any Focus": "任意专注模式",
+  "Set Time Range…": "设置时间段…",
+  "Choose App…": "选择应用…",
+  "Enter Name…": "输入名称…",
+  "Set Level…": "设置电量…",
+  "The tweak didn't answer. Is RemoteCompanion installed and SpringBoard resprung?": "插件没有响应。RemoteCompanion 是否已安装并注销过 SpringBoard？",
+  "Shake Device": "摇晃设备",
+  "Find My Sound": "查找声音",
+  "CarPlay Connected": "CarPlay 已连接",
+  "CarPlay Disconnected": "CarPlay 已断开",
+  "Rotated to Landscape": "转为横屏",
+  "Rotated to Portrait": "转为竖屏",
+  "Incoming Call": "来电",
+  "Call Started": "通话开始",
+  "Call Ended": "通话结束",
+  "Volume Up Hold": "音量加长按",
+  "Volume Down Hold": "音量减长按",
+  "Volume Up + Down (Both)": "音量加+减（同时）",
+  "Volume Up then Down": "音量加后减",
+  "Volume Down then Up": "音量减后加",
+  "Power Double-Tap": "电源双击",
+  "Power Long Press": "电源长按",
+  "Power Triple Click": "电源三击",
+  "Power Quadruple Click": "电源四击",
+  "Power + Volume Up": "电源+音量加",
+  "Power + Volume Down": "电源+音量减",
+  "Status Bar Left Hold": "状态栏左侧长按",
+  "Status Bar Center Hold": "状态栏中部长按",
+  "Status Bar Right Hold": "状态栏右侧长按",
+  "Status Bar Swipe Left": "状态栏左滑",
+  "Status Bar Swipe Right": "状态栏右滑",
+  "Status Bar Double Tap": "状态栏双击",
+  "2-Finger Top Slide Down": "双指顶部下滑",
+  "2-Finger Bottom Slide Up": "双指底部上滑",
+  "Home Button (Triple Click)": "主屏幕键（三击）",
+  "Home Button (Quadruple Click)": "主屏幕键（四击）",
+  "Home Button (Hold)": "主屏幕键（长按）",
+  "Home Button (Double Click)": "主屏幕键（双击）",
+  "Touch ID Hold (Rest Finger)": "Touch ID 长按（驻留）",
+  "Touch ID Single Tap": "Touch ID 单击",
+  "Left Edge Swipe Up": "左缘上滑",
+  "Left Edge Swipe Down": "左缘下滑",
+  "Right Edge Swipe Up": "右缘上滑",
+  "Right Edge Swipe Down": "右缘下滑",
+  "Ringer Muted (Silent Mode On)": "响铃已静音（静音模式开）",
+  "Ringer Unmuted (Silent Mode Off)": "响铃已取消静音（静音模式关）",
+  "Ringer Toggled (Any Change)": "响铃切换（任意变化）",
+  "Ping iPhone": "呼叫 iPhone",
+  "Ping iPhone (Hold)": "呼叫 iPhone（长按）",
+  "Bottom Bar Swipe Left": "底部横条左滑",
+  "Bottom Bar Swipe Right": "底部横条右滑",
+  "Bottom Swipe Up (Left)": "底部上滑（左侧）",
+  "Bottom Swipe Up (Center)": "底部上滑（中部）",
+  "Bottom Swipe Up (Right)": "底部上滑（右侧）",
+  "Else If": "否则如果",
+  "Time Range": "时间段",
+  "End Repeat": "结束重复",
+  "End If": "结束如果",
+  "Conditional Block": "条件代码块",
+  "Unknown Action": "未知动作",
+  "Flashlight Toggle": "手电筒开关",
+  "Flashlight On": "手电筒开",
+  "Flashlight Off": "手电筒关",
+  "Appearance Dark": "深色外观",
+  "Appearance Light": "浅色外观",
+  "Appearance Toggle": "外观切换",
+  "Rotate Lock": "锁定旋转",
+  "Rotate Unlock": "解锁旋转",
+  "Rotate Toggle": "旋转锁开关",
+  "WiFi On": "Wi-Fi 开",
+  "WiFi Off": "Wi-Fi 关",
+  "WiFi Toggle": "Wi-Fi 开关",
+  "Cellular On": "蜂窝数据开",
+  "Cellular Off": "蜂窝数据关",
+  "Cellular Toggle": "蜂窝数据开关",
+  "Bluetooth On": "蓝牙开",
+  "Bluetooth Off": "蓝牙关",
+  "Bluetooth Toggle": "蓝牙开关",
+  "Location Services On": "定位服务开",
+  "Location Services Off": "定位服务关",
+  "Location Services Toggle": "定位服务开关",
+  "NFC Scanner Resume": "NFC 读取恢复",
+  "NFC Scanner Pause": "NFC 读取暂停",
+  "NFC Scanner Toggle": "NFC 读取开关",
+  "Button Triggers Pause 15 Minutes": "按键触发器暂停 15 分钟",
+  "Button Triggers Pause 1 Hour": "按键触发器暂停 1 小时",
+  "Button Triggers Pause Until Resumed": "按键触发器暂停至手动恢复",
+  "Button Triggers Resume": "按键触发器恢复",
+  "Location Services Status": "定位服务状态",
+  "Screen Recording Toggle": "屏幕录制开关",
+  "Start Screen Recording": "开始屏幕录制",
+  "Stop Screen Recording": "停止屏幕录制",
+  "Screen Recording Status": "屏幕录制状态",
+  "Unlock Device (Ask for Passcode)": "解锁设备（询问密码）",
+  "Lock Toggle (Ask for Passcode)": "锁定开关（询问密码）",
+  "Do Not Disturb On": "勿扰开",
+  "Do Not Disturb Off": "勿扰关",
+  "Do Not Disturb Toggle": "勿扰开关",
+  "Focus Off": "关闭专注模式",
+  "Low Power Mode On": "低电量模式开",
+  "Low Power Mode Off": "低电量模式关",
+  "Low Power Mode Toggle": "低电量模式开关",
+  "Noise Cancellation On": "降噪开",
+  "Noise Cancellation Off": "降噪关",
+  "Transparency Mode": "通透模式",
+  "Airplane On": "飞行模式开",
+  "Airplane Off": "飞行模式关",
+  "Airplane Toggle": "飞行模式开关",
+  "AudioMix On": "AudioMix 开",
+  "AudioMix Off": "AudioMix 关",
+  "AudioMix Toggle": "AudioMix 开关",
+  "AudioMix Status": "AudioMix 状态",
+  "Auto-Lock Toggle": "自动锁定开关",
+  "Auto-Lock Never (Off)": "自动锁定永不（关闭）",
+  "Mute Toggle": "静音开关",
+  "Mute On": "静音开",
+  "Mute Off": "静音关",
+  "Mute Status": "静音状态",
+  "Open Control Center": "打开控制中心",
+  "Refresh Icon Cache": "刷新图标缓存",
+  "Swipe Up": "上滑",
+  "Swipe Down": "下滑",
+  "Swipe Left": "左滑",
+  "Swipe Right": "右滑",
+  "Silent Vibrate On": "静音振动开",
+  "Silent Vibrate Off": "静音振动关",
+  "Silent Vibrate Toggle": "静音振动开关",
+  "Silent Vibrate Status": "静音振动状态",
+  "Ring Vibrate On": "响铃振动开",
+  "Ring Vibrate Off": "响铃振动关",
+  "Ring Vibrate Toggle": "响铃振动开关",
+  "Ring Vibrate Status": "响铃振动状态",
+  "SneakyCam Photo": "SneakyCam 拍照",
+  "SneakyCam Video": "SneakyCam 录像",
+  "Open Video Camera (2x, Flash)": "打开视频相机（2x，闪光）",
+  "Open Video Camera (2x)": "打开视频相机（2x）",
+  "Open Video Camera (1x, Flash)": "打开视频相机（1x，闪光）",
+  "Open Camera (Photo 0.5x)": "打开相机（拍照 0.5x）",
+  "Open Camera (Photo 2x)": "打开相机（拍照 2x）",
+  "Open Camera (Photo)": "打开相机（拍照）",
+  "Open Camera (Portrait 2x)": "打开相机（人像 2x）",
+  "Open Camera (Portrait)": "打开相机（人像）",
+  "Open Camera (Front Selfie)": "打开相机（前置自拍）",
+  "Open Camera (Slo-Mo)": "打开相机（慢动作）",
+  "Open Camera (Time-Lapse)": "打开相机（延时摄影）",
+  "Open Camera (Cinematic)": "打开相机（电影效果）",
+  "Open Camera (Pano)": "打开相机（全景）",
+  "Unlock Device (Saved Passcode)": "解锁设备（已保存密码）",
+  "Lock Toggle (Saved Passcode)": "锁定开关（已保存密码）",
+  "Disconnect Airplay": "断开 AirPlay",
+  "Play Haptics in Silent Mode": "静音模式触感",
+  "Play Haptics in Ring Mode": "响铃模式触感",
+  "Vibrate on Silent": "静音时振动",
+  "Vibrate on Ring": "响铃时振动",
+  "Pause Until Resumed": "暂停至手动恢复",
+  "Noise Cancellation": "降噪",
+  "Open Video Camera": "打开视频相机",
+  "Open Camera": "打开相机",
+  "Front Selfie": "前置自拍",
+  "Scan Again": "重新扫描",
+  "Available Outputs": "可用输出",
+  "Paired Devices": "已配对设备",
+  "Only outputs reachable right now are listed.": "只列出当前可连接的输出。",
+  "Matches any paired device whose name contains this text.": "名称包含此文本的任意已配对设备均可匹配。",
+  "Volume Buttons": "音量键",
+  "Power Button": "电源键",
+  "Screen Gestures": "屏幕手势",
+  "Edge Gestures": "边缘手势",
+  "Bottom Bar Gestures": "底部横条手势",
+  "Multi-Finger Gestures": "多指手势",
+  "Apple Watch": "Apple Watch",
+  "Device State": "设备状态",
+  "Motion Gestures": "动作手势",
+  "WiFi Network Triggers": "Wi-Fi 网络触发器",
+  "Bluetooth Device Triggers": "蓝牙设备触发器",
+  "Audio Output Triggers": "音频输出触发器",
+  "Notification Triggers": "通知触发器",
+  "App Launch Triggers": "应用启动触发器",
+  "App Exit Triggers": "应用退出触发器",
+  "Scheduled Triggers": "定时触发器",
+  "MQTT Subscription Triggers": "MQTT 订阅触发器",
+  "Other Triggers": "其他触发器",
+  "Focus Modes": "专注模式",
+  "Runs when no Focus is left on.": "所有专注模式都关闭时运行。",
+  "Runs when any Focus turns on, including a switch from another.": "任意专注模式开启时运行（包括切换到另一专注模式）。",
+  "Focus On": "专注模式开启",
+  "Tap the drawing to replay it. Numbers show the order of the touches; a ring is a tap.": "点按示意图可回放。数字表示触摸顺序；圆环表示点按。",
+  "Play on Phone": "在本机播放",
+  "Saved Gestures": "已存手势",
+  "While recording, a red tab sits at the screen's edge. Pull it out to show Stop. Show Stop After brings Stop out by itself after a time without a touch. Stop on Touch stops a playing gesture when you touch the screen. Show Touches marks where a playing gesture touches.": "录制时屏幕边缘有一个红色标签，拉出即可显示停止按钮。「自动弹出停止按钮」在无触摸一段时间后自动弹出。触摸即停会在触碰屏幕时停止手势播放。显示触摸点会标记手势播放时的触摸位置。",
+  "Recording starts after a short countdown. Use the phone as usual, then tap Stop. Touches play back with the same timing, so start from the screen the gesture begins on.": "录制在短暂倒计时后开始。正常使用手机，然后点停止。触摸按原时序回放，请从手势开始的那个界面开始操作。",
+  "Clear All Gestures?": "清除全部手势？",
+  "Clear Gesture?": "清除手势？",
+  "Actions that play it stop working.": "播放它的动作将失效。",
+  "Actions that play them stop working.": "播放它们的动作将失效。",
+  "The file couldn't be read.": "文件无法读取。",
+  "No gestures were found in the file.": "文件中未找到手势。",
+  "Nothing Recorded": "未录制内容",
+  "No touches were recorded before Stop.": "点停止前没有录到任何触摸。",
+  "The recording couldn't be saved.": "录制无法保存。",
+  "The current recording is lost. Actions that play this gesture play the new one.": "当前录制将丢失。播放此手势的动作将播放新录制。",
+  "Connection Details": "连接详情",
+  "Enable Home Assistant integration to trigger entity toggles, call services, and run scenes from triggers.": "启用 Home Assistant 集成后可由触发器控制实体、调用服务和运行场景。",
+  "Specify your local or remote Home Assistant instance URL and a Long-Lived Access Token created in your HA profile.": "填写本地或远程 Home Assistant 实例 URL，以及在 HA 个人资料中创建的长期访问令牌。",
+  "Configure external service integrations to trigger actions and control third-party automations.": "配置外部服务集成，以触发动作并控制第三方自动化。",
+  "Authentication failed (check Web Server username/password)": "认证失败（检查 Web 服务器用户名/密码）",
+  "Web Server Details": "Web 服务器详情",
+  "Enable Keyboard Maestro integration to trigger macros on your Mac over Wi-Fi or LAN.": "启用 Keyboard Maestro 集成后可经 Wi-Fi 或局域网触发 Mac 上的宏。",
+  "Configure the URL and authentication credentials specified in Keyboard Maestro Preferences > Web Server.": "填写 Keyboard Maestro 偏好设置 > Web 服务器 中指定的 URL 与认证凭据。",
+  "Host is empty": "主机为空",
+  "Connection rejected": "连接被拒绝",
+  "Unacceptable protocol version": "协议版本不可用",
+  "Identifier rejected": "标识符被拒绝",
+  "Server unavailable": "服务器不可用",
+  "Bad username or password": "用户名或密码错误",
+  "Not authorized": "未授权",
+  "MQTT Error Code %d": "MQTT 错误码 {0}",
+  "Failed to send CONNECT packet": "发送 CONNECT 包失败",
+  "Broker Details": "服务器详情",
+  "Enable MQTT integration to publish topics and trigger smart home or IoT automations directly.": "启用 MQTT 集成后可直接发布主题，触发智能家居或 IoT 自动化。",
+  "Configure your MQTT broker host, port, and optional credentials. Standard MQTT 3.1.1 protocol is used.": "配置 MQTT 服务器的主机、端口与可选凭据。使用标准 MQTT 3.1.1 协议。",
+  "Edit MQTT Trigger": "编辑 MQTT 触发器",
+  "New MQTT Trigger": "新建 MQTT 触发器",
+  "Payload Match (Optional)": "负载匹配（可选）",
+  "Trigger Name (Optional)": "触发器名称（可选）",
+  "Enter the topic to subscribe to. Supports exact topics or wildcards (+ for single level, # for multi-level).": "输入要订阅的主题。支持精确主题或通配符（+ 匹配单层，# 匹配多层）。",
+  "Leave empty to trigger on any message received on this topic, or enter exact text/JSON payload to match.": "留空则收到该主题任何消息都触发；也可输入精确文本/JSON 负载进行匹配。",
+  "Hold nearest NFC tag to back of iPhone.": "将最近的 NFC 标签贴近 iPhone 背面。",
+  "Could not read Tag UID": "无法读取标签 UID",
+  "Connection failed": "连接失败",
+  "Tag does not support UID reading": "标签不支持读取 UID",
+  "Edit Notification": "编辑通知",
+  "New Notification": "新建通知",
+  "Any App": "任意应用",
+  "Target App": "目标应用",
+  "Notification Bundle ID Override (Optional)": "通知 Bundle ID 覆盖（可选）",
+  "Text Match (Optional)": "文本匹配（可选）",
+  "Choose which app's notifications to listen for, or leave as 'Any App' to match all incoming notifications.": "选择要监听哪个应用的通知；保持「任意应用」可匹配所有到来的通知。",
+  "Manually specify a custom notification bundle ID if iOS delivers notifications under a different identifier (e.g. com.apple.ShazamNotifications).": "若 iOS 用其他标识符投递通知（如 com.apple.ShazamNotifications），可手动指定自定义通知 Bundle ID。",
+  "Matches text in the title, subtitle, or body (case-insensitive).": "匹配标题、副标题或正文中的文本（不区分大小写）。",
+  "Any Notification": "任意通知",
+  "Repeat Round only has a value inside a Repeat.": "重复轮次仅在重复代码块内有值。",
+  "Variable names use letters, digits and _ only.": "变量名只能用字母、数字和 _。",
+  "Play Gesture": "播放手势",
+  "Playback Speed": "播放速度",
+  "Record and manage gestures in Settings > Gestures.": "在 设置 > 手势 中录制和管理手势。",
+  "Faster or slower playback can change flicks and long presses.": "加快或放慢播放可能改变快滑与长按的判定。",
+  "Stopped at the 1,000-round limit": "已到 1000 轮上限停止",
+  "Left the loop": "已离开循环",
+  "Time limit reached": "到达时间上限",
+  "Stopped here": "在此停止",
+  "Run History is off. Turn it on with Keep in the ••• menu.": "运行历史已关闭。在 ••• 菜单中打开「保留」以启用。",
+  "Stop ends that run of the trigger, even during a wait or a loop; Stop All ends every run. Tap a run to follow it, with the action it's on highlighted.": "「停止」结束该触发器的那次运行（包括等待和循环中）；「全部停止」结束所有运行。点某次运行可跟踪其进度，当前动作会高亮。",
+  "Edit SSH Command": "编辑 SSH 命令",
+  "New SSH Command": "新建 SSH 命令",
+  "Pick the server this command runs on. Manage servers in Settings > Integrations > SSH Hosts.": "选择运行此命令的服务器。在 设置 > 集成 > SSH 主机 中管理服务器。",
+  "Runs on the remote machine, exactly as typed. Multiple lines are allowed.": "在远程机器上按输入原样执行，允许多行。",
+  "Edit SSH Host": "编辑 SSH 主机",
+  "New SSH Host": "新建 SSH 主机",
+  "Leave blank to keep": "留空保持不变",
+  "Private Key": "私钥",
+  "Host Required": "必须填写主机",
+  "Enter a hostname or IP address.": "输入主机名或 IP 地址。",
+  "Invalid Host": "主机无效",
+  "Hostname may not start with - or contain spaces.": "主机名不能以 - 开头或包含空格。",
+  "Invalid Username": "用户名无效",
+  "Username may not start with - or contain spaces.": "用户名不能以 - 开头或包含空格。",
+  "Key Path Required": "必须填写密钥路径",
+  "Enter the path to the private key, e.g. ~/.ssh/id_rsa.": "输入私钥路径，例如 ~/.ssh/id_rsa。",
+  "The key file must already exist on this iPhone. A path starting with ~ expands to the home directory.": "密钥文件必须已存在于本机。以 ~ 开头的路径会展开为用户主目录。",
+  "The saved password is never shown. Leave the field blank to keep it, or type a new one to replace it.": "已保存的密码不会显示。留空保持不变，输入新密码则替换。",
+  "Saved passwords are never shown once stored. Leave empty for key-agent logins.": "已保存的密码不会再次显示。留空则使用密钥代理登录。",
+  "Key Path": "密钥路径",
+  "Configured Hosts": "已配置主机",
+  "Edit Schedule": "编辑定时",
+  "New Schedule": "新建定时",
+  "Execution Time": "执行时间",
+  "Repeat Days": "重复日期",
+  "Failed to create UNIX socket": "创建 UNIX 套接字失败",
+  "Could not connect to RemoteCompanion tweak (UNIX socket)": "无法连接 RemoteCompanion 插件（UNIX 套接字）",
+  "Failed to send command": "发送命令失败",
+  "Text or Number": "文本或数字",
+  "Stores this text or number, replacing the current value. {name} inserts another variable's value; {round} inserts the repeat round.": "保存此文本或数字并替换当前值。{name} 插入其他变量的值；{round} 插入重复轮次。",
+  "Random Number": "随机数",
+  "Stores a random whole number from From to To, both included. Each can be a number or a {variable}.": "保存一个从「从」到「到」的随机整数（含两端）。两端均可为数字或 {variable}。",
+  "Runs an RC command and stores its answer. For example, wifi status stores \"WiFi ON\".": "运行 RC 命令并保存其应答。例如 wifi status 会保存「WiFi ON」。",
+  "Runs an RC command and stores the first number in its answer. For example, volume answers \"Volume: 100%\" and stores 100.": "运行 RC 命令并保存应答中的第一个数字。例如 volume 应答「Volume: 100%」则保存 100。",
+  "Adds the amount to the variable. A variable without a value starts at 0, so Add 1 works as a counter.": "将数值加到变量上。无值变量从 0 开始，因此加 1 可当计数器用。",
+  "Subtracts the amount from the variable. A variable without a value starts at 0.": "从变量中减去数值。无值变量从 0 开始。",
+  "Multiplies the variable by this number.": "将变量乘以此数值。",
+  "Divides the variable by this number. Dividing by 0 leaves it unchanged.": "将变量除以此数值。除以 0 则保持不变。",
+  "Rounds the variable to this many decimal places; empty rounds to a whole number. For example, 2 turns 3.14159 into 3.14.": "将变量四舍五入到指定小数位；留空则取整。例如 2 会把 3.14159 变成 3.14。",
+  "The current pass of a Repeat: 1, 2, 3…": "重复的当前轮次：1、2、3…",
+  "Set Variable": "设置变量",
+  "Choose Command": "选择命令",
+  "Choose the variable to change. Its value must be a number; otherwise it stays unchanged and Run History shows why.": "选择要更改的变量。其值必须是数字，否则保持不变，原因会显示在运行历史中。",
+  "Changes the value this run set. It is forgotten when the run ends.": "更改本次运行设置的值。运行结束后即失效。",
+  "Changes the saved value, which every trigger can use.": "更改保存的值，所有触发器都可使用。",
+  "Set Value": "设置值",
+  "Change Value": "更改值",
+  "Number Only": "仅数字",
+  "This Run Only": "仅本次运行",
+  "Enable the built-in Web UI to configure RemoteCompanion from a browser.": "启用内置 Web UI，可从浏览器配置 RemoteCompanion。",
+  "Configure connections to external services and automations.": "配置外部服务与自动化的连接。",
+  "NFC, banners, logging, and display options, and the variables that Set Variable actions save.": "NFC、横幅、日志与显示选项，以及「设置变量」动作保存的变量。",
+  "Recorded gestures and the recording tab's options.": "已录制的手势与录制标签的选项。",
+  "See what's running on this device, and run tests that share their results.": "查看本机正在运行的内容，并运行可分享结果的测试。",
+  "Export your configuration to share or backup. Import to restore.": "导出配置用于分享或备份。导入可恢复。",
+  "No list from RemoteCompanion": "RemoteCompanion 未返回列表",
+  "Testing Method": "测试方式",
+  "Steps the phone can't do by itself. They run first, so the phone can be left alone for the rest.": "手机无法自行完成的步骤。这些步骤先运行，之后即可放着不管。",
+  "Your triggers are swapped for test ones (their actions don't run) and put back after.": "你的触发器会被换成测试触发器（其动作不运行），结束后恢复原样。",
+  "To begin, go to the home screen and press Volume Up.": "开始前请回到主屏幕并按音量加。",
+  "Button presses are tested in Button Triggers.": "按键测试在按键触发器页进行。",
+  "Each press is done twice: with the tweak off, then on. iOS responds to every press as it would to a real one.": "每次按压测两遍：先关插件再开插件。iOS 对每次按压都会像真实按压一样响应。",
+  "If Conditions": "如果条件",
+  "Toggle Actions": "开关类动作",
+  "Stock vs Tweak": "原生与插件对比",
+  "Checks each If condition against the phone's current state.": "用手机当前状态逐一检查如果条件。",
+  "Switches each toggle action and reads it back, then restores everything.": "逐一切换开关动作并回读状态，最后全部恢复。",
+  "Checks that each gesture and sensor trigger fires once.": "检查每个手势与传感器触发器是否各触发一次。",
+  "Compares each button press with the tweak off and on.": "对比每个按键在插件关闭与开启时的表现。",
+  "Checks that each button trigger fires once, with the presses done by the tweak.": "检查每个按键触发器是否各触发一次，按压由插件完成。",
+  "A Test Is Running": "测试正在运行",
+  "Stop it first, or wait for it to finish.": "请先停止，或等它结束。",
+  "Each toggle is switched and put back afterwards. Toggles that drop connections for a moment are left out unless you include them.": "每个开关都会切换并在结束后复原。会短暂断开连接的开关默认不测，除非手动勾选。",
+  "Not set": "未设置",
+  "Forgotten in 1 minute": "1 分钟后清除",
+  "Lets test runs unlock the phone between steps. It stays on this phone only (in its Keychain, never in a backup), and is forgotten after 30 minutes, a restart, or if it doesn't unlock the phone.": "允许测试步骤间解锁手机。密码只存于本机钥匙串（绝不进备份），30 分钟后、重启后或解锁失败时自动清除。",
+  "Your settings are put back when a test ends.": "测试结束后会恢复你的设置。",
+  "Reports of finished tests appear here.": "完成的测试报告会显示在这里。",
+  "Waiting to start: go to the home screen and press Volume Up.": "等待开始：回到主屏幕并按音量加。",
+  "True for that one minute.": "仅那一分钟内成立。",
+  "True from the start time, past midnight, until the end time.": "从开始时间跨过午夜直到结束时间成立。",
+  "True from the start time until the end time.": "从开始时间到结束时间成立。",
+  "Status Bar": "状态栏",
+  "App Triggers": "应用触发器",
+  "Long press to run it now": "长按立即运行",
+  "Button triggers paused": "按键触发器已暂停",
+  "Button triggers paused by another tweak": "按键触发器被其他插件暂停",
+  "Audio Output": "音频输出",
+  "App Exit": "应用退出",
+  "Its actions are deleted too.": "其动作也会被删除。",
+  "Main BG": "主背景",
+  "Settings BG": "设置背景",
+  "Select Actions BG": "选择动作背景",
+  "Block BG": "代码块背景",
+  "Nav Bar BG": "导航栏背景",
+  "Selection Highlight": "选择高亮",
+  "Current UI Color Tweaks:\\n": "当前 UI 颜色调整：\\n",
+  "True when the variable equals this text or number. Letter case doesn't matter.": "变量等于此文本或数字时成立（不区分大小写）。",
+  "Is Not": "不等于",
+  "True when the variable doesn't equal this text or number. Letter case doesn't matter.": "变量不等于此文本或数字时成立（不区分大小写）。",
+  "True when this text appears anywhere in the variable. Letter case doesn't matter.": "此文本出现在变量中任意位置时成立（不区分大小写）。",
+  "Is Above": "高于",
+  "True when the variable is a number greater than this one.": "变量是大于此值的数字时成立。",
+  "Is Below": "低于",
+  "True when the variable is a number less than this one.": "变量是小于此值的数字时成立。",
+  "Has Value": "有值",
+  "Has Any Value": "有任意值",
+  "True when the variable has any value.": "变量有任意值时成立。",
+  "No Value": "无值",
+  "Has No Value": "无任何值",
+  "True when the variable has no value or was never set.": "变量无值或从未设置时成立。",
+  "The variable to check.": "要检查的变量。",
+  "Use letters, digits and _, without spaces, not starting with a digit. \"round\" is reserved.": "用字母、数字和 _，无空格，不能以数字开头。「round」为保留字。",
+  "Set Variable actions save variables here, for all triggers. In an action's text, {name} becomes the value. Tap one to change it; swipe to delete.": "「设置变量」动作把变量保存在这里，供所有触发器使用。动作文本中 {name} 会替换为值。点按可修改，侧滑可删除。",
+  "Any Network": "任意网络",
+  "Trusted Networks": "受信任网络",
+  "This iPhone Only": "仅本机",
+  "Protects raw shell and root commands from unauthenticated local network callers.": "保护原生 shell 与 root 命令不被未认证的局域网调用。",
+  "Anyone can name a network the same as a trusted one, so add only private networks.": "任何人都能把网络命名成与受信任网络相同的名字，因此只添加私有网络。",
+  "The Web UI can be reached only while this iPhone is on a trusted Wi-Fi network. This iPhone can always reach it.": "仅当本机连接受信任 Wi-Fi 网络时可访问 Web UI。本机始终可以访问。",
+  "The Web UI can be reached only from this iPhone, at localhost.": "Web UI 仅可从本机（localhost）访问。",
+  "The Web UI can be reached from any device on the same network as this iPhone.": "与本机同网络的任何设备都可访问 Web UI。",
+  "Edit WiFi Trigger": "编辑 Wi-Fi 触发器",
+  "New WiFi Trigger": "新建 Wi-Fi 触发器",
+  "Network Name (SSID)": "网络名称（SSID）",
+  "ldrestart": "ldrestart"
+ },
+ "regex": [
+  [
+   "^Recording tap in (\\d+)\\.\\.\\.$",
+   [
+    "{0} 秒后录制点击…"
+   ]
+  ],
+  [
+   "^Connected to MQTT broker \\((.+):(\\d+)\\) successfully!$",
+   [
+    "已连接 MQTT 服务器（{0}:{1}）！"
+   ]
+  ],
+  [
+   "^Server returned HTTP status (\\d+)$",
+   [
+    "服务器返回 HTTP 状态 {0}"
+   ]
+  ],
+  [
+   "^Loaded (\\d+) action\\(s\\)\\.$",
+   [
+    "已加载 {0} 个动作。"
+   ]
+  ],
+  [
+   "^Wait ([0-9.]+)s$",
+   [
+    "等待 {0} 秒"
+   ]
+  ],
+  [
+   "^Delay ([0-9.]+)s$",
+   [
+    "延迟 {0} 秒"
+   ]
+  ],
+  [
+   "^Toggle \\((.+)\\)$",
+   [
+    "切换（{0}）"
+   ]
+  ],
+  [
+   "^Turn On \\((.+)\\)$",
+   [
+    "打开（{0}）"
+   ]
+  ],
+  [
+   "^Turn Off \\((.+)\\)$",
+   [
+    "关闭（{0}）"
+   ]
+  ],
+  [
+   "^Parameter: (.+)$",
+   [
+    "参数：{0}"
+   ]
+  ],
+  [
+   "^Trigger: (.+)$",
+   [
+    "触发器：{0}"
+   ]
+  ],
+  [
+   "^Any Notification from (.+)$",
+   [
+    "来自 {0} 的任意通知"
+   ]
+  ],
+  [
+   "^Any Notification containing '(.+)'$",
+   [
+    "包含「{0}」的任意通知"
+   ]
+  ],
+  [
+   "^Notification from (.+) containing '(.+)'$",
+   [
+    "来自 {0} 且包含「{1}」的通知"
+   ]
+  ],
+  [
+   "^Connect (.+)$",
+   [
+    "连接 {0}"
+   ]
+  ],
+  [
+   "^Disconnect (.+)$",
+   [
+    "断开 {0}"
+   ]
+  ],
+  [
+   "^Kill (.+)$",
+   [
+    "结束 {0}"
+   ]
+  ],
+  [
+   "^Launch (.+)$",
+   [
+    "启动 {0}"
+   ]
+  ],
+  [
+   "^Open (.+)$",
+   [
+    "打开 {0}"
+   ]
+  ],
+  [
+   "^Run (.+)$",
+   [
+    "运行 {0}"
+   ]
+  ],
+  [
+   "^Swipe (.+)$",
+   [
+    "滑动 {0}"
+   ]
+  ],
+  [
+   "^Hold at (.+)$",
+   [
+    "长按 {0}"
+   ]
+  ],
+  [
+   "^Tap at (.+)$",
+   [
+    "点击 {0}"
+   ]
+  ],
+  [
+   "^Repeat (.+)$",
+   [
+    "重复 {0}"
+   ]
+  ],
+  [
+   "^Set Brightness (.+)$",
+   [
+    "设置亮度 {0}"
+   ]
+  ],
+  [
+   "^Set Volume (.+)$",
+   [
+    "设置音量 {0}"
+   ]
+  ],
+  [
+   "^Flashlight ([0-9.]+)%$",
+   [
+    "手电筒 {0}%"
+   ]
+  ],
+  [
+   "^HA Toggle: (.+)$",
+   [
+    "HA 切换：{0}"
+   ]
+  ],
+  [
+   "^HA Turn On: (.+)$",
+   [
+    "HA 打开：{0}"
+   ]
+  ],
+  [
+   "^HA Turn Off: (.+)$",
+   [
+    "HA 关闭：{0}"
+   ]
+  ],
+  [
+   "^HA Call (.+)$",
+   [
+    "HA 调用 {0}"
+   ]
+  ],
+  [
+   "^HA: (.+)$",
+   [
+    "HA：{0}"
+   ]
+  ],
+  [
+   "^KM: (.+) \\((.+)\\)$",
+   [
+    "KM：{0}（{1}）"
+   ]
+  ],
+  [
+   "^KM: (.+)$",
+   [
+    "KM：{0}"
+   ]
+  ],
+  [
+   "^MQTT: (.+) \\((.+)\\)$",
+   [
+    "MQTT：{0}（{1}）"
+   ]
+  ],
+  [
+   "^MQTT: (.+)$",
+   [
+    "MQTT：{0}"
+   ]
+  ],
+  [
+   "^NFC Tag (.+)$",
+   [
+    "NFC 标签 {0}"
+   ]
+  ],
+  [
+   "^Error \\(NDEF\\): (.+)$",
+   [
+    "错误（NDEF）：{0}"
+   ]
+  ],
+  [
+   "^Could not read file: (.+)$",
+   [
+    "无法读取文件：{0}"
+   ]
+  ],
+  [
+   "^Found: (.+)$",
+   [
+    "找到：{0}"
+   ]
+  ],
+  [
+   "^Open Camera \\((.+)\\)$",
+   [
+    "打开相机（{0}）"
+   ]
+  ],
+  [
+   "^(.+) Time is Between (.+)$",
+   [
+    "{0} 时间介于 {1}"
+   ]
+  ],
+  [
+   "^(.+) seconds$",
+   [
+    "{0} 秒"
+   ]
+  ],
+  [
+   "^(.+) is\\.\\.\\.$",
+   [
+    "{0} 是…"
+   ]
+  ],
+  [
+   "^Could not connect to (.+)$",
+   [
+    "无法连接 {0}"
+   ]
+  ],
+  [
+   "^Could not resolve host '(.+)'$",
+   [
+    "无法解析主机「{0}」"
+   ]
+  ],
+  [
+   "^last ([0-9.]+), ([0-9.]+)$",
+   [
+    "上次 {0}, {1}"
+   ]
+  ],
+  [
+   "^Tap Target \\((\\d+)\\)$",
+   [
+    "点击目标（{0}）"
+   ]
+  ],
+  [
+   "^RemoteCompanion Tap Test\\nhits (\\d+)\\n(.*)$",
+   [
+    "RemoteCompanion 点击测试\n命中 {0}\n{1}"
+   ]
+  ],
+  [
+   "^Paste\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^(.+)\\ Selected$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Delete\\ (.+)\\?$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Name\\ \\(optional\\):\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Parameter:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Wait\\ (.+)s$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Use\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Done\\ —\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^(.+)\\ \\(now:\\ (.+)\\)$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Toggle\\ \\((.+)\\)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Turn\\ On\\ \\((.+)\\)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Turn\\ Off\\ \\((.+)\\)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^(\\d+)\\ Host(.+)$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Trigger:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Error:\\ (.+)\\ \\((.+)\\ (\\d+)\\)$",
+   [
+    "{0}{1}{2}"
+   ]
+  ],
+  [
+   "^Error\\ \\(NDEF\\):\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Found:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Could\\ not\\ read\\ file:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Delete\\ “(.+)”\\?$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Add\\ “(.+)”$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^When\\ Triggered:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Leave\\ empty\\ for\\ its\\ default\\ name,\\ “(.+)”\\.$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Failed\\ to\\ serialize\\ actions\\ for\\ export:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^(.+)\\ is\\.\\.\\.$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^This\\ block\\ contains\\ (\\d+)\\ actions\\.$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Battery\\ Rises\\ to\\ (\\d+)%$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Battery\\ Drops\\ to\\ (\\d+)%$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Repeat\\ While\\ Time\\ is\\ Between\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Repeat\\ While\\ (.+)\\ is\\ (.+)$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Wait\\ Until\\ Time\\ is\\ Between\\ (.+)\\ \\(up\\ to\\ (.+)\\)$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Wait\\ Until\\ (.+)\\ \\(up\\ to\\ (.+)\\)$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Wait\\ Until\\ (.+)\\ is\\ (.+)\\ \\(up\\ to\\ (.+)\\)$",
+   [
+    "{0}{1}{2}"
+   ]
+  ],
+  [
+   "^Open\\ Camera\\ \\((.+)(.+)\\)$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Turn\\ On\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Set\\ Volume\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Set\\ Ringer\\ Volume\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Set\\ Brightness\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^HA\\ Turn\\ On:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^HA\\ Turn\\ Off:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Tap\\ at\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Hold\\ at\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Clear\\ (\\d+)\\ Gestures\\?$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Server\\ returned\\ HTTP\\ status\\ (\\d+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Notification\\ from\\ (.+)\\ containing\\ '(.+)'$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Any\\ Notification\\ from\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Any\\ Notification\\ containing\\ '(.+)'$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Enter\\ a\\ (.+)\\ from\\ (.+)\\ to\\ (.+),\\ or\\ choose\\ a\\ variable\\ with\\ \\+\\.$",
+   [
+    "{0}{1}{2}"
+   ]
+  ],
+  [
+   "^Left\\ the\\ loop\\ (.+)×$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Not\\ changed:\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Set\\ to\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^The\\ last\\ (\\d+)\\ runs\\ of\\ (.+)\\ are\\ kept\\.\\ Tap\\ a\\ run\\ to\\ see\\ its\\ actions\\ as\\ they\\ ran\\.$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Failed\\ to\\ write\\ to:\\\\n(.+)\\\\n\\\\nError:\\ (.+)$",
+   [
+    "{0}{1}"
+   ]
+  ],
+  [
+   "^Forgotten\\ in\\ (\\d+)\\ minutes$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^Button\\ triggers\\ paused\\ until\\ (.+)$",
+   [
+    "{0}"
+   ]
+  ],
+  [
+   "^(.+)\\n(.+) passed, (.+) failed, (.+) skipped$",
+   [
+    "{0}\n通过 {1}，失败 {2}，跳过 {3}"
+   ]
+  ],
+  [
+   "^([0-9.]+) s \\u2013 ([0-9.]+) s \\u00B7 ([0-9.]+) s long$",
+   [
+    "{0}–{1} 秒 · 共 {2} 秒"
+   ]
+  ],
+  [
+   "^(\\d+) (.+), ([0-9.]+) s$",
+   [
+    "{0} 个{1}，{2} 秒"
+   ]
+  ],
+  [
+   "^Recording tap in (\\d+) ms$",
+   [
+    "{0} 毫秒后录制点击…"
+   ]
+  ]
+ ]
+}
