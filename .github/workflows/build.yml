@@ -17,57 +17,45 @@ jobs:
           brew install ldid dpkg xz make
           echo "$(brew --prefix make)/libexec/gnubin" >> "$GITHUB_PATH"
 
-      - name: Generate translation files
-        run: python3 gen/gen.py
-
-      - name: Setup SDK
+      - name: Prepare Theos
         run: |
           set -euo pipefail
+          export THEOS="$HOME/theos"
+          git clone --recursive --depth=1 https://github.com/theos/theos.git "$THEOS"
           git clone --depth=1 --filter=blob:none --sparse https://github.com/theos/sdks.git /tmp/sdks
           ( cd /tmp/sdks && git sparse-checkout set iPhoneOS16.5.sdk )
-
-      - name: Build Rootless
-        run: |
-          set -euo pipefail
-          export THEOS="$HOME/theos-rootless"
-          export PATH="$THEOS/bin:$PATH"
-          git clone --recursive --depth=1 https://github.com/theos/theos.git "$THEOS"
           mkdir -p "$THEOS/sdks"
           cp -R /tmp/sdks/iPhoneOS16.5.sdk "$THEOS/sdks/"
+          echo "THEOS=$THEOS" >> "$GITHUB_ENV"
+          echo "$THEOS/bin" >> "$GITHUB_PATH"
 
-          make clean
-          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
+      - name: Build (rootless)
+        run: make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
 
-          mkdir -p dist
-          for f in packages/*.deb; do
-            mv "$f" "dist/${f#packages/}"
-          done
-
-      - name: Build RootHide
+      - name: Verify slices
         run: |
-          set -euo pipefail
-          export THEOS="$HOME/theos-roothide"
-          export PATH="$THEOS/bin:$PATH"
-          git clone --recursive --depth=1 https://github.com/roothide/theos.git "$THEOS"
-          mkdir -p "$THEOS/sdks"
-          cp -R /tmp/sdks/iPhoneOS16.5.sdk "$THEOS/sdks/"
-
-          make clean
-          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=roothide
-
-          for f in packages/*.deb; do
-            base="${f#packages/}"
-            mv "$f" "dist/${base%.deb}-roothide.deb"
+          set -uo pipefail
+          STAGE=.theos/_/var/jb
+          fail=0
+          for f in "$STAGE"/Library/MobileSubstrate/DynamicLibraries/*.dylib; do
+            echo "== $f"
+            lipo -info "$f"
+            archs=$(lipo -archs "$f")
+            case "$archs" in
+              *arm64e*) ;;
+              *) echo "::error file=$f::missing arm64e slice"; fail=1 ;;
+            esac
           done
+          exit $fail
 
       - uses: actions/upload-artifact@v4
         with:
-          name: remote-companion-cn-debs
-          path: dist/*.deb
+          name: remote-companion-cn-deb
+          path: packages/*.deb
           if-no-files-found: error
 
       - name: Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: dist/*.deb
+          files: packages/*.deb
