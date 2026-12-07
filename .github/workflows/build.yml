@@ -19,24 +19,26 @@ jobs:
           brew install ldid dpkg xz make
           echo "$(brew --prefix make)/libexec/gnubin" >> "$GITHUB_PATH"
 
-      - name: Prepare Theos
+      - name: Prepare Rootless Theos
         run: |
           set -euo pipefail
-          export THEOS="$HOME/theos"
+          export THEOS="$HOME/theos-rootless"
           git clone --recursive --depth=1 https://github.com/theos/theos.git "$THEOS"
           git clone --depth=1 --filter=blob:none --sparse https://github.com/theos/sdks.git /tmp/sdks
           ( cd /tmp/sdks && git sparse-checkout set iPhoneOS16.5.sdk )
           mkdir -p "$THEOS/sdks"
           cp -R /tmp/sdks/iPhoneOS16.5.sdk "$THEOS/sdks/"
-          echo "THEOS=$THEOS" >> "$GITHUB_ENV"
-          echo "$THEOS/bin" >> "$GITHUB_PATH"
 
       - name: Build (rootless)
         run: |
+          set -euo pipefail
+          export THEOS="$HOME/theos-rootless"
+          export PATH="$THEOS/bin:$PATH"
           chmod -R 0755 layout/DEBIAN/* 2>/dev/null || true
+          make clean
           make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
 
-      - name: Verify slices
+      - name: Verify slices (rootless)
         run: |
           set -uo pipefail
           STAGE=.theos/_/var/jb
@@ -52,14 +54,42 @@ jobs:
           done
           exit $fail
 
+      - name: Prepare RootHide Theos & Build (roothide)
+        run: |
+          set -euo pipefail
+          export THEOS="$HOME/theos-roothide"
+          export PATH="$THEOS/bin:$PATH"
+          git clone --recursive --depth=1 https://github.com/roothide/theos.git "$THEOS"
+          mkdir -p "$THEOS/sdks"
+          cp -R /tmp/sdks/iPhoneOS16.5.sdk "$THEOS/sdks/"
+
+          chmod -R 0755 layout/DEBIAN/* 2>/dev/null || true
+          make clean
+          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=roothide
+
+          mkdir -p dist
+          cp packages/*.deb dist/
+          for f in dist/*.deb; do
+            case "$f" in
+              *-roothide.deb) ;;
+              *) mv "$f" "${f%.deb}-roothide.deb" ;;
+            esac
+          done
+
+      - name: Collect all debs
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cp packages/*.deb dist/ 2>/dev/null || true
+
       - uses: actions/upload-artifact@v4
         with:
-          name: remote-companion-cn-deb
-          path: packages/*.deb
+          name: remote-companion-cn-debs
+          path: dist/*.deb
           if-no-files-found: error
 
       - name: Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: packages/*.deb
+          files: dist/*.deb
