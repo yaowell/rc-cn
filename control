@@ -1,0 +1,9 @@
+Package: com.saihgupr.remotecompanioncn
+Name: RemoteCompanion CN (Externalized)
+Version: 470
+Architecture: iphoneos-arm64
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Depends: mobilesubstrate
+Maintainer: 777qwq
+Author: 777qwq yaowell
+Section: Localization
