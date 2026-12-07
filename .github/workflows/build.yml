@@ -9,6 +9,8 @@ on:
 jobs:
   build:
     runs-on: macos-15
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -30,7 +32,9 @@ jobs:
           echo "$THEOS/bin" >> "$GITHUB_PATH"
 
       - name: Build (rootless)
-        run: make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
+        run: |
+          chmod -R 0755 layout/DEBIAN/* 2>/dev/null || true
+          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
 
       - name: Verify slices
         run: |
