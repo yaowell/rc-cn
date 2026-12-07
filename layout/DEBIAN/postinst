@@ -1,0 +1,14 @@
+#!/bin/bash
+# 用汉化 WebUI 覆盖本体原版（不抢文件所有权；本体升级回英文则重装本包恢复）
+SRC=""
+for base in /var/jb /; do
+  if [ -f "$base/Library/Application Support/RemoteCompanionCN/rc_webui.html" ]; then
+    SRC="$base/Library/Application Support/RemoteCompanionCN/rc_webui.html"
+    TGT="$base/Library/Application Support/RemoteCompanion/rc_webui.html"
+    if [ -f "$TGT" ]; then
+      cp -f "$SRC" "$TGT"
+      chmod 644 "$TGT" 2>/dev/null
+    fi
+  fi
+done
+exit 0
