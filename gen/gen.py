@@ -222,9 +222,10 @@ def load_tables():
     exact = dict(base['exact'])
     regex = [(p, list(t)) for p, t in base['regex']]
 
-    new = json.load(open(os.path.join(DATA, 'cn470.json'), encoding='utf-8'))
     added = 0
-    for k, v in new.items():
+    for name in ('cn470.json', 'cn500.json'):
+      new = json.load(open(os.path.join(DATA, name), encoding='utf-8'))
+      for k, v in new.items():
         k2 = unescape(k)
         if k2 in DANGER or k in DANGER:
             continue
@@ -248,10 +249,10 @@ def load_tables():
 def build():
     exact, regex, added, moved = load_tables()
     L = [HEAD % (len(exact), len(regex))]
-    L.append('    RCCNExact = [@')
+    L.append('    RCCNExact = @{')
     for k, v in sorted(exact.items()):
         L.append('        @"%s" : @"%s",' % (esc(k), esc(v)))
-    L.append('    ] copy];')
+    L.append('    };')
     L.append('    NSMutableDictionary *low = [NSMutableDictionary dictionary];')
     L.append('    for (NSString *k in RCCNExact) low[[k lowercaseString]] = RCCNExact[k];')
     L.append('    RCCNLower = [low copy];')
