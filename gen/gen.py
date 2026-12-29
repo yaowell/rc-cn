@@ -28,32 +28,61 @@ FMT = re.compile(r'%@|%ld|%lu|%\.\df|%%')
 
 
 def unescape(s):
-    return re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), s)
+    """把 JSON 里的 \\uXXXX 以及遗留的 C 转义（\\" \\\\ \\n \\t）还原成真实字符。"""
+    s = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), s)
+    out, i = [], 0
+    while i < len(s):
+        c = s[i]
+        if c == '\\' and i + 1 < len(s):
+            n = s[i + 1]
+            now = {'"': '"', '\\': '\\', 'n': '\n', 't': '\t', 'r': '\r'}.get(n)
+            if now is not None:
+                out.append(now); i += 2; continue
+        out.append(c); i += 1
+    return ''.join(out)
 
 
-def fmt_to_regex(key):
-    """把 '%@ of %ld' 转成 ('^(.+) of (\\d+)$', '{0} of {1}')"""
-    pat, out, gi, i = '', '', 0, 0
+FMT_TOKEN = re.compile(r'%@|%lld|%ld|%lu|%\.\df|%d|%s|%%')
+FMT_PAT = {'%@': '(.+)', '%ld': r'(\d+)', '%lu': r'(\d+)', '%lld': r'(\d+)',
+           '%d': r'(\d+)', '%s': '(.+)'}
+
+
+def fmt_to_regex(key, value=None):
+    """把 key（英文，带 %@ / %ld ...）转成正则；模板取自译文 value。
+
+    value 里可以继续写 %@/%ld（按出现顺序变成 {0} {1} ...），也可以直接写 {0} {1}。
+    只有 key 里的格式符才决定正则的捕获组。
+    """
+    # 正则：只按英文 key 里的格式符建捕获组
+    pat, i = '', 0
     while i < len(key):
-        c = key[i]
-        if c == '%':
-            m = re.match(r'%@|%ld|%lu|%\.1f|%\.2f|%%', key[i:])
+        if key[i] == '%':
+            m = FMT_TOKEN.match(key, i)
+            if m:
+                s = m.group(0)
+                pat += '%' if s == '%%' else (r'(\d+(?:\.\d+)?)' if s.startswith('%') and s.endswith('f') else FMT_PAT[s])
+                i = m.end()
+                continue
+        pat += re.escape(key[i])
+        i += 1
+
+    # 模板：按译文里格式符出现的顺序换成 {0} {1} ...
+    src = key if value is None else value
+    out, gi, k = '', 0, 0
+    while k < len(src):
+        if src[k] == '%':
+            m = FMT_TOKEN.match(src, k)
             if m:
                 s = m.group(0)
                 if s == '%%':
-                    pat += '%'
-                elif s == '%@':
-                    gi += 1; pat += '(.+)'; out += '{%d}' % (gi - 1)
-                elif s in ('%ld', '%lu'):
-                    gi += 1; pat += r'(\d+)'; out += '{%d}' % (gi - 1)
-                elif s == '%.1f':
-                    gi += 1; pat += r'(\d+\.\d)'; out += '{%d}' % (gi - 1)
-                elif s == '%.2f':
-                    gi += 1; pat += r'(\d+\.\d{2})'; out += '{%d}' % (gi - 1)
-                i += len(s)
+                    out += '%'
+                else:
+                    out += '{%d}' % gi
+                    gi += 1
+                k = m.end()
                 continue
-        pat += re.escape(c)
-        i += 1
+        out += src[k]
+        k += 1
     return '^' + pat + '$', out
 
 
@@ -85,7 +114,7 @@ static NSDictionary *RCCNLower;  // ALL-UPPERCASE 标题的小写回落
 static NSArray *RCCNRegex;
 
 static NSString *RCCNTranslate(NSString *src) {
-    if (!src || src.length == 0 || src.length > 400) return src;
+    if (!src || src.length == 0 || src.length > 900) return src;
     NSString *hit = RCCNExact[src];
     if (hit) return hit;
     for (NSArray *pair in RCCNRegex) {
@@ -226,16 +255,16 @@ def load_tables():
     for name in ('cn470.json', 'cn500.json'):
       new = json.load(open(os.path.join(DATA, name), encoding='utf-8'))
       for k, v in new.items():
-        k2 = unescape(k)
+        k2, v2 = unescape(k), unescape(v)
         if k2 in DANGER or k in DANGER:
             continue
-        exact[k2] = v          # 新译文优先，覆盖基础表里的旧条目
+        exact[k2] = v2         # 新译文优先，覆盖基础表里的旧条目
         added += 1
 
     moved = []
     for k in list(exact):
         if FMT.search(k):
-            r = fmt_to_regex(k)
+            r = fmt_to_regex(k, exact[k])
             if r and '{' in r[1]:
                 regex.append((r[0], [r[1]]))
                 moved.append(k)
@@ -243,7 +272,21 @@ def load_tables():
         del exact[k]
     for k in DANGER:
         exact.pop(k, None)
-    return exact, regex, added, len(moved)
+
+    # 长字面量的规则优先：^Repeat While Time is Between (.+)$ 要先于 ^Repeat (.+)$
+    def literal_weight(p):
+        return len(re.sub(r'\([^()]*\)|[\\^$]', '', p))
+
+    seen = set()
+    uniq = []
+    for p, tpls in regex:
+        key = (p, tuple(tpls))
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append((p, tpls))
+    uniq.sort(key=lambda pt: -literal_weight(pt[0]))
+    return exact, uniq, added, len(moved)
 
 
 def build():
